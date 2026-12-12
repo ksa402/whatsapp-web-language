@@ -8,7 +8,13 @@ Pick the language of WhatsApp Web yourself and keep it after every refresh, inst
 
 **Completely free and open source** (MIT): no ads, no accounts, no paid version.
 
-[![Download](https://img.shields.io/badge/Download-Latest%20release-13794d?logo=github)](https://github.com/ksa402/whatsapp-web-language/releases/latest)
+<a href="https://chromewebstore.google.com/detail/hplllhnbjmnmdmpjlfpkhonklehommhm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="store/chrome-web-store-dark.png">
+    <img src="store/chrome-web-store-light.png" width="280" alt="Available in the Chrome Web Store">
+  </picture>
+</a>
+
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ksa402)
 
 </div>
@@ -44,7 +50,9 @@ location.reload();
 
 ## Install
 
-Chrome, Edge, Brave and other Chromium browsers:
+From the [Chrome Web Store](https://chromewebstore.google.com/detail/hplllhnbjmnmdmpjlfpkhonklehommhm) (Chrome, Edge, Brave and other Chromium browsers).
+
+Or by hand:
 
 1. Download the zip from the [latest release](https://github.com/ksa402/whatsapp-web-language/releases/latest) and extract it to a folder you will keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.

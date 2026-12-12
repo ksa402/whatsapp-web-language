@@ -24,4 +24,6 @@
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Press **Load unpacked** and choose the folder that contains `manifest.json`.
 
+Chrome Web Store: https://chromewebstore.google.com/detail/hplllhnbjmnmdmpjlfpkhonklehommhm
+
 Support: https://buymeacoffee.com/ksa402
